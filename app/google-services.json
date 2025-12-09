@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "877396550656",
+    "firebase_url": "https://post8-ee554-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8-ee554",
+    "storage_bucket": "post8-ee554.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877396550656:android:b3b46753ca8450196f64e5",
+        "android_client_info": {
+          "package_name": "com.example.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ0cEqclq_NlUOAokNHHZQ4srzHuWX9nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
